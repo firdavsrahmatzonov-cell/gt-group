@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GT Group — Трикотажное полотно и готовая одежда | grandtex.uz</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <div class="nav-inner">
+    <a href="#" class="brand">
+      <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50 8L90 48L80 58L50 28L20 58L10 48L50 8Z" fill="#66c22e"/>
+        <path d="M50 32L76 58L66 68L50 52L34 68L24 58L50 32Z" fill="#46a324"/>
+        <path d="M50 56L62 68L50 80L38 68L50 56Z" fill="#1f7a38"/>
+      </svg>
+      <span>GT GROUP</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#catalog" data-i18n="nav_catalog">Каталог</a>
+      <a href="#about" data-i18n="nav_about">О фабрике</a>
+      <a href="#logistics" data-i18n="nav_logistics">Логистика</a>
+      <a href="#contacts" data-i18n="nav_contacts">Контакты</a>
+    </nav>
+    <div class="header-controls">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="lang-btn active" data-lang="ru">РУС</button>
+        <button class="lang-btn" data-lang="en">ENG</button>
+        <button class="lang-btn" data-lang="uz">UZB</button>
+      </div>
+      <button class="theme-btn" id="themeBtn" title="Theme">🌙</button>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-card">
+    <div>
+      <div class="hero-badge" data-i18n="hero_badge">Узбекистан · Производство с 2012 года</div>
+      <h1 data-i18n="hero_title">Трикотажное полотно и готовая одежда высокого качества</h1>
+      <p data-i18n="hero_desc">Современное европейское оборудование, полный цикл производства — от вязания и крашения полотна до пошива и международной логистики в СНГ и Европу.</p>
+      <div class="hero-actions">
+        <a href="#catalog" class="btn btn-light" data-i18n="btn_catalog">Смотреть каталог</a>
+        <a href="#contacts" class="btn btn-outline" data-i18n="btn_contact">Связаться с нами</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><strong>60+</strong><span data-i18n="stat_tons">тонн полотна в месяц</span></div>
+      <div class="stat"><strong>2012</strong><span data-i18n="stat_year">год основания</span></div>
+      <div class="stat"><strong>60+</strong><span data-i18n="stat_items">позиций в каталоге</span></div>
+      <div class="stat"><strong>CIS / EU</strong><span data-i18n="stat_export">экспорт и доставка</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="catalog">
+  <div class="sec-head">
+    <div>
+      <h2 data-i18n="cat_heading">Каталог продукции</h2>
+      <div class="sec-sub" id="countLabel"></div>
+    </div>
+  </div>
+
+  <div class="toolbar">
+    <div class="tabs" id="tabs"></div>
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input type="text" id="searchInput" placeholder="Поиск по артикулу или названию..." />
+    </div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="about">
+  <div class="about-box">
+    <div class="about-text">
+      <h2 data-i18n="about_title">О компании GT Group</h2>
+      <p data-i18n="about_p1">С 2012 года компания GT Group (Республика Узбекистан) производит широкий ассортимент трикотажного полотна из хлопчатобумажной и смесовой пряжи с добавлением лайкры и полиэстера, а также шьёт трикотажную одежду и постельное бельё.</p>
+      <p data-i18n="about_p2">Производственный цикл включает вязание полотна, крашение, пошив и контроль качества готовой продукции. Мощность фабрики — свыше 60 тонн трикотажного полотна в месяц.</p>
+      <div class="equip-list">
+        <span class="chip">Mayer &amp; Cie (DE)</span>
+        <span class="chip">Terrot (DE)</span>
+        <span class="chip">Jumberca (ES)</span>
+        <span class="chip">Pilotelli (IT)</span>
+        <span class="chip">Orizio (IT)</span>
+        <span class="chip">Amtek (CZ)</span>
+      </div>
+    </div>
+    <div class="about-img">
+      <img id="aboutImg" alt="GT Group Production" />
+    </div>
+  </div>
+</section>
+
+<section id="logistics">
+  <div class="sec-head">
+    <div>
+      <h2 data-i18n="log_title">Логистика — TML (Trans Maximum Logistics)</h2>
+      <div class="sec-sub" data-i18n="log_sub">Авто-, ж/д и авиаперевозки грузов · www.tml.uz · info@tml.uz</div>
+    </div>
+  </div>
+  <div class="log-grid" id="logGrid"></div>
+</section>
+
+<section id="contacts">
+  <div class="sec-head">
+    <div>
+      <h2 data-i18n="contacts_title">Наши офисы и контакты</h2>
+      <div class="sec-sub">www.grandtex.uz · info@grandtex.uz</div>
+    </div>
+  </div>
+  <div class="offices">
+    <div class="office">
+      <h3 data-i18n="off_zangiata">Офис в Зангиате</h3>
+      <p data-i18n="addr_zangiata">111818, Ташкентская область, Зангиатинский район, МСГ Эркин, 14 км, М-39</p>
+      <a href="tel:+998712317105">+998 71 231-71-05</a>
+      <a href="mailto:info@grandtex.uz">info@grandtex.uz</a>
+    </div>
+    <div class="office">
+      <h3 data-i18n="off_yangiyul">Офис в Янгиюле</h3>
+      <p data-i18n="addr_yangiyul">Янгиюльский район, МСГ Югонтепа, махалля «Обод»</p>
+      <a href="tel:+998712310236">+998 71 231-02-36</a>
+      <a href="tel:+998908067328">+998 90 806-73-28</a>
+      <a href="tel:+998935491971">+998 93 549-19-71</a>
+    </div>
+    <div class="office">
+      <h3 data-i18n="off_tashkent">Офис в Ташкенте</h3>
+      <p data-i18n="addr_tashkent">г. Ташкент, Юнусабадский район, Ц-6, 85/21</p>
+      <a href="tel:+998712317100">+998 71 231-71-00</a>
+      <a href="tel:+998946175285">+998 94 617-52-85</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>© GT Group · <span data-i18n="footer_text">Каталог трикотажного полотна и готовых изделий (www.grandtex.uz)</span></div>
+</footer>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal">
+    <button class="modal-close" id="modalClose">×</button>
+    <div class="modal-img"><img id="mImg" src="" alt="" /></div>
+    <div class="modal-info">
+      <div class="chip" id="mSku" style="align-self:flex-start"></div>
+      <h3 id="mTitle"></h3>
+      <div class="spec-row"><span data-i18n="lbl_fabric">Полотно</span><span id="mFabric"></span></div>
+      <div class="spec-row"><span data-i18n="lbl_comp">Состав</span><span id="mComp"></span></div>
+      <div class="spec-row"><span data-i18n="lbl_dens">Плотность</span><span id="mDens"></span></div>
+      <div class="spec-row"><span data-i18n="lbl_sizes">Размеры</span><span id="mSizes"></span></div>
+      <a href="#contacts" class="btn btn-primary" style="margin-top:10px" id="mOrderBtn" data-i18n="btn_inquiry">Запросить прайс / заказ</a>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

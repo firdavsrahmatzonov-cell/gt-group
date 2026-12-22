@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://firdavsrahmatzonov-cell.github.io/gt-group/cf/sitemap.xml
